@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign year = page.started | date: '%Y' %}
+{% assign year = page.started | default: page.date | date: '%Y' %}
 {% assign tags = page.tags | join: '' %}
 {% assign categories = page.categories | join: '' %}
 
@@ -106,9 +106,11 @@ layout: default
       <figure class="empty-review">
         {% if page.cover %}
           <img class="empty-review-cover" alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">
-          <figcaption class="empty-review-caption">
-            Cover of <em>{{ page.title }}</em>
-          </figcaption>
+          {% unless page.cover_caption == false %}
+            <figcaption class="empty-review-caption">
+              Cover of <em>{{ page.title }}</em>
+            </figcaption>
+          {% endunless %}
         {% elsif page.olid %}
           <img class="empty-review-cover" alt="{{ page.title }} cover" src="http://covers.openlibrary.org/b/olid/{{ page.olid }}-L.jpg?default=false">
           <figcaption class="empty-review-caption">
@@ -129,9 +131,11 @@ layout: default
       <figure>
         {% if page.cover %}
           <img alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">
-          <figcaption>
-            Cover of <em>{{ page.title }}</em>
-          </figcaption>
+          {% unless page.cover_caption == false %}
+            <figcaption>
+              Cover of <em>{{ page.title }}</em>
+            </figcaption>
+          {% endunless %}
         {% elsif page.olid %}
           <img alt="{{ page.title }} cover" src="http://covers.openlibrary.org/b/olid/{{ page.olid }}-L.jpg?default=false">
           <figcaption>

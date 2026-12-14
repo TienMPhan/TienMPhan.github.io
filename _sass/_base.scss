@@ -1390,7 +1390,8 @@ figure.cover {
     background-color: #62c462;
   }
 
-  figcaption.interested {
+  figcaption.interested,
+  figcaption.recommended {
     font-family: monospace;
     color: #23212d;
     text-transform: uppercase;
