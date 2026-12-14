@@ -9,14 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
-        },{id: "nav-publications",
+  },{id: "nav-publications",
           title: "publications",
           description: "publications by categories in reversed chronological order.",
           section: "Navigation",
@@ -30,14 +23,32 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
+        },{id: "nav-bookshelf",
+          title: "bookshelf",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/books/";
+          },
+        },{id: "dropdown-blog",
+              title: "blog",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/books/";
+                window.location.href = "/blog/";
               },
-            },{id: "post-when-transformers-learn-to-speak-protein",
+            },{id: "post-designing-antibodies-from-scratch",
+        
+          title: "Designing Antibodies from Scratch",
+        
+        description: "How RFdiffusion Achieves Atomic-Level Precision",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/Antibody-RFdiffusion/";
+          
+        },
+      },{id: "post-when-transformers-learn-to-speak-protein",
         
           title: "When Transformers learn to speak protein",
         
@@ -224,11 +235,21 @@ ninja.data = [{
             window.location.href = "/blog/2025/AlphaFold2/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
+      },{id: "books-computer-simulation-of-liquids",
+          title: 'Computer Simulation of Liquids',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
+              window.location.href = "/books/computer_simulation_of_liquids/";
+            },},{id: "books-understanding-molecular-simulation-from-algorithms-to-applications",
+          title: 'Understanding Molecular Simulation: From Algorithms to Applications',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/understanding_molecular_simulation/";
+            },},{id: "books-statistical-mechanics-theory-and-molecular-simulation",
+          title: 'Statistical Mechanics: Theory and Molecular Simulation',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/statistical_mechanics_theory_and_molecular_simulation/";
             },},{id: "news-a-long-announcement-with-details",
           title: 'A long announcement with details',
           description: "",
@@ -251,6 +272,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-work-on-refining-all-atom-force-field-has-been-online-in-nature-communications-sparkles-firecracker",
           title: 'Our work on refining all-atom force field has been online in Nature Communications!...',
+          description: "",
+          section: "News",},{id: "news-congratulations-to-tien-on-receiving-a-k99-r00-pathway-to-independence-award-from-the-national-institute-of-general-medical-sciences-nigms-in-may-2026-for-the-project-multiscale-computational-models-of-heterochromatin-phase-separation",
+          title: 'Congratulations to Tien on receiving a K99/R00 Pathway to Independence Award from the...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
