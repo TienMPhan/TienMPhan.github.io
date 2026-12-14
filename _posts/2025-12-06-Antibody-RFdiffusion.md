@@ -107,7 +107,7 @@ The validation step deserves particular attention. At the project's outset, Alph
 
 ## Experimental validation confirms epitope-specific binding for VHHs
 
-The authors designed VHHs targeting six disease-relevant antigens: *Clostridium difficile* toxin B (TcdB), influenza H1 hemagglutinin, RSV sites I and III, SARS-CoV-2 receptor-binding domain (RBD), and $\text{IL-7Rα}$. After computational filtering, designs were screened either by yeast surface display (9,000 designs per target) or *E. coli* expression with surface plasmon resonance (SPR; 95 designs per target).
+The authors designed VHHs targeting six disease-relevant antigens: _Clostridium difficile_ toxin B (TcdB), influenza H1 hemagglutinin, RSV sites I and III, SARS-CoV-2 receptor-binding domain (RBD), and $\text{IL-7Rα}$. After computational filtering, designs were screened either by yeast surface display (9,000 designs per target) or _E. coli_ expression with surface plasmon resonance (SPR; 95 designs per target).
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0" style="max-width: 100%; margin: auto;">
