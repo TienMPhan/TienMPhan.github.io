@@ -235,11 +235,76 @@ ninja.data = [{
             window.location.href = "/blog/2025/AlphaFold2/";
           
         },
-      },{id: "books-computer-simulation-of-liquids",
+      },{id: "books-molecular-modelling-principles-and-applications",
+          title: 'Molecular Modelling: Principles and Applications',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/molecular_modelling_principles_and_applications/";
+            },},{id: "books-statistical-physics-of-biomolecules-an-introduction",
+          title: 'Statistical Physics of Biomolecules: An Introduction',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/statistical_physics_of_biomolecules/";
+            },},{id: "books-molecular-modeling-and-simulation-an-interdisciplinary-guide",
+          title: 'Molecular Modeling and Simulation: An Interdisciplinary Guide',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/molecular_modeling_and_simulation/";
+            },},{id: "books-physical-biology-of-the-cell",
+          title: 'Physical Biology of the Cell',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/physical_biology_of_the_cell/";
+            },},{id: "books-an-introduction-to-markov-state-models-and-their-application-to-long-timescale-molecular-simulation",
+          title: 'An Introduction to Markov State Models and Their Application to Long Timescale Molecular...',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/markov_state_models/";
+            },},{id: "books-cell-biology-by-the-numbers",
+          title: 'Cell Biology by the Numbers',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/cell_biology_by_the_numbers/";
+            },},{id: "books-deep-learning",
+          title: 'Deep Learning',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/deep_learning/";
+            },},{id: "books-protein-actions-principles-and-modeling",
+          title: 'Protein Actions: Principles and Modeling',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/protein_actions/";
+            },},{id: "books-computer-simulation-of-liquids",
           title: 'Computer Simulation of Liquids',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/computer_simulation_of_liquids/";
+            },},{id: "books-biological-physics-energy-information-life",
+          title: 'Biological Physics: Energy, Information, Life',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/biological_physics/";
+            },},{id: "books-molecular-simulations-fundamentals-and-practice",
+          title: 'Molecular Simulations: Fundamentals and Practice',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/molecular_simulations_fundamentals_and_practice/";
+            },},{id: "books-machine-learning-meets-quantum-physics",
+          title: 'Machine Learning Meets Quantum Physics',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/machine_learning_meets_quantum_physics/";
+            },},{id: "books-geometric-deep-learning-grids-groups-graphs-geodesics-and-gauges",
+          title: 'Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/geometric_deep_learning/";
+            },},{id: "books-an-introduction-to-statistical-learning-with-applications-in-python",
+          title: 'An Introduction to Statistical Learning: with Applications in Python',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/statistical_learning_with_python/";
             },},{id: "books-understanding-molecular-simulation-from-algorithms-to-applications",
           title: 'Understanding Molecular Simulation: From Algorithms to Applications',
           description: "",
@@ -250,6 +315,16 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/statistical_mechanics_theory_and_molecular_simulation/";
+            },},{id: "books-understanding-deep-learning",
+          title: 'Understanding Deep Learning',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/understanding_deep_learning/";
+            },},{id: "books-molecular-driving-forces-statistical-thermodynamics-in-biology-chemistry-physics-and-nanoscience",
+          title: 'Molecular Driving Forces: Statistical Thermodynamics in Biology, Chemistry, Physics, and Nanoscience',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/molecular_driving_forces/";
             },},{id: "news-a-long-announcement-with-details",
           title: 'A long announcement with details',
           description: "",
@@ -273,7 +348,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-work-on-refining-all-atom-force-field-has-been-online-in-nature-communications-sparkles-firecracker",
           title: 'Our work on refining all-atom force field has been online in Nature Communications!...',
           description: "",
-          section: "News",},{id: "news-congratulations-to-tien-on-receiving-a-k99-r00-pathway-to-independence-award-from-the-national-institute-of-general-medical-sciences-nigms-in-may-2026-for-the-project-multiscale-computational-models-of-heterochromatin-phase-separation",
+          section: "News",},{id: "news-congratulations-to-tien-on-receiving-a-k99-r00-pathway-to-independence-award-from-the-national-institute-of-general-medical-sciences-nigms-in-may-2026-for-the-project-multiscale-computational-models-of-heterochromatin-phase-separation-sparkles-balloon-tada",
           title: 'Congratulations to Tien on receiving a K99/R00 Pathway to Independence Award from the...',
           description: "",
           section: "News",},{id: "projects-project-1",
