@@ -1,5 +1,6 @@
 ---
 layout: book-review
+shelf_section: Molecular Modeling and Simulation
 title: Computer Simulation of Liquids
 author: Michael P. Allen and Dominic J. Tildesley
 cover: assets/img/book_covers/computer_simulation_of_liquids.jpg
@@ -8,7 +9,7 @@ isbn: "9780198803195"
 categories: [computational-biophysics, molecular-simulation]
 date: 2017-06-22
 released: "2nd edition · Oxford University Press · 2017"
-status: Recommended
+status: Practical guide
 ---
 
 Allen and Tildesley show how to build, run, and analyze simulations of simple and complex liquids. It’s a practical reference for undergraduate and graduate researchers who want to understand how molecular dynamics and Monte Carlo work in code. The examples with model fluids provide a place to practice measuring structure and diffusion before applying those tools to systems such as lipid membranes.

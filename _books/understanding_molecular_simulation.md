@@ -1,5 +1,6 @@
 ---
 layout: book-review
+shelf_section: Molecular Modeling and Simulation
 title: "Understanding Molecular Simulation: From Algorithms to Applications"
 author: Daan Frenkel and Berend Smit
 cover: assets/img/book_covers/understanding_molecular_simulation.jpg
@@ -8,7 +9,7 @@ isbn: "9780323902922"
 categories: [computational-biophysics, molecular-simulation]
 date: 2023-07-13
 released: "3rd edition · Academic Press · 2023"
-status: Recommended
+status: Start here
 ---
 
 Frenkel and Smit connect the statistical mechanics of molecular systems to the algorithms used to simulate them. For undergraduate and graduate researchers starting in computational biophysics, the book explains when to use Monte Carlo sampling, what a molecular dynamics trajectory can tell you, and how to choose an ensemble for the question you want to answer. The pseudocode and worked examples help connect these choices to the settings in a simulation package.

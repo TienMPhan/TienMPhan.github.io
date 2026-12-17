@@ -1366,12 +1366,44 @@ ninja-keys::part(ninja-input-wrapper) {
   color: var(--global-text-color);
 }
 
+.book-shelf-heading {
+  color: var(--book-shelf-heading-light, var(--global-text-color));
+  font-weight: 700;
+
+  html[data-theme="dark"] & {
+    color: var(--book-shelf-heading-dark, var(--global-text-color));
+  }
+
+  &#ai-and-machine-learning {
+    --book-shelf-heading-light: #613d94;
+    --book-shelf-heading-dark: #d7beff;
+  }
+
+  &#molecular-modeling-and-simulation {
+    --book-shelf-heading-light: #23598a;
+    --book-shelf-heading-dark: #a6d2fb;
+  }
+
+  &#molecular-and-cellular-biophysics {
+    --book-shelf-heading-light: #236b59;
+    --book-shelf-heading-dark: #9be0c9;
+  }
+
+  &#statistical-mechanics-and-thermodynamics {
+    --book-shelf-heading-light: #8a4b24;
+    --book-shelf-heading-dark: #f3bf93;
+  }
+}
+
 figure.cover {
   display: inline-block;
+  max-width: calc(100% - 1rem);
   text-align: center;
   margin: 0.5rem; /* adjust as needed */
 
   img {
+    max-width: 100%;
+    object-fit: contain;
     vertical-align: bottom;
   }
 
@@ -1433,6 +1465,28 @@ figure.cover {
     color: #23212d;
     text-transform: uppercase;
     background-color: #b0abb3;
+  }
+
+  figcaption.start-here,
+  figcaption.practical-guide,
+  figcaption.theory-and-reference {
+    padding: 0.25rem 0.5rem;
+    border-radius: 0 0 0.25rem 0.25rem;
+    color: #23212d;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  figcaption.start-here {
+    background-color: #d8efdf;
+  }
+
+  figcaption.practical-guide {
+    background-color: #dbeafe;
+  }
+
+  figcaption.theory-and-reference {
+    background-color: #e9dff7;
   }
 
   /* mouse over link */

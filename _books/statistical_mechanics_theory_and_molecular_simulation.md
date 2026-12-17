@@ -1,5 +1,6 @@
 ---
 layout: book-review
+shelf_section: Statistical Mechanics and Thermodynamics
 title: "Statistical Mechanics: Theory and Molecular Simulation"
 author: Mark E. Tuckerman
 cover: assets/img/book_covers/statistical_mechanics_theory_and_molecular_simulation.jpg
@@ -8,7 +9,7 @@ isbn: "9780198825562"
 categories: [computational-biophysics, molecular-simulation, statistical-mechanics]
 date: 2023-08-01
 released: "2nd edition · Oxford University Press · 2023"
-status: Recommended
+status: Theory and reference
 ---
 
 Tuckerman develops the statistical mechanics behind molecular simulation, linking microscopic motion to measurable properties such as averages, fluctuations, and time correlations. It is a graduate-level reference for researchers who want to understand why a simulation samples a particular ensemble, how to estimate a free-energy difference, or what a time correlation function measures.
